@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
+*.spec.bak
+
+# PyInstaller build artifacts
+build/
+*.pkg
+*.toc
+*.pyz
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# FFmpeg binaries (large, download separately)
+bin/ffmpeg.exe
+bin/ffprobe.exe
+
+# Generated assets (auto-created at build/runtime)
+assets/icon.ico
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs / temp
+*.log
+ffmpeg2pass*.log
